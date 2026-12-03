@@ -10,7 +10,7 @@
 ### 2. Fixed
 - Restored the original copyright notices in source files derived from the Linux kernel (dw-edma, virt-dma, dmaengine.h) and from the Xilinx XDMA driver.
 - The DKMS package no longer includes local build artifacts (`Module.symvers`, `*.mod.c`, `modules.order`), sanity test logs, or the prebuilt `pcie_test` binary.
-- Fixed `dxrt-cli` sometimes reporting "came back with firmware 0.0.0" and failing after a firmware update that succeeded
+- Fixed `dxcli` sometimes reporting "came back with firmware 0.0.0" and failing after a firmware update that succeeded
 
 ### 3. Added
 - The GPL-2.0 full text (`COPYING`) and the license summary (`/usr/share/doc/dxrt-driver-dkms/copyright`) are now included in the DKMS package.
